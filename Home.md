@@ -1,6 +1,6 @@
 Solitaire XNA example application demonstrates how to develop the well-known card game with 2D card textures for Windows Phone using XNA Game Studio. This game example has been implemented with several different technologies, the last of these being this XNA version. The example was initially implemented with [Symbian C++](http://www.developer.nokia.com/info/sw.nokia.com/id/a544fb72-c335-42c2-9707-8d1abeb332e0/S60_5th_Edition_Solitaire_Game_Example_v1_1_en.zip.html) in March 2009. This Windows Phone implementation has been rewritten based on the [Qt implementation of the example](https://github.com/nokia-developer/solitaire-qt).
 
-![Screenshot](https://github.com/nokia-developer/solitaire-wp/raw/master/doc/screenshots/xnasolitaire_2.png)
+![Screenshot](https://github.com/Microsoft/solitaire-wp/raw/master/doc/screenshots/xnasolitaire_2.png)
 
 See the game in action here: http://www.youtube.com/watch?v=igvCgCTQNW8
 
@@ -22,7 +22,7 @@ The biggest difference between platforms is that this version of Solitaire is im
 
 Cards are shuffled to different decks. The deck class is the base class for the other decks, which have some specific functionality. For example, the cards in the !TargetDeck are positioned accurately on top of each other.
 
-![Class diagram](https://github.com/nokia-developer/solitaire-wp/raw/master/doc/ClassDiagram.png)
+![Class diagram](https://github.com/Microsoft/solitaire-wp/raw/master/doc/ClassDiagram.png)
 
 ### Tombstoning
 
